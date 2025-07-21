@@ -14,6 +14,31 @@
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
 		7699B88040F8A987B510C191 /* libPods-groccer-groccerTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-groccer-groccerTests.a */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		35EB5012D9EF44F287BC90E5 /* GilroyBlack.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9EC0A482EE7F456EBE2BFBDE /* GilroyBlack.ttf */; };
+		39002678B3A744B1A610C2BC /* GilroyBlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 00C669A6E1DB4393A0E5B400 /* GilroyBlackItalic.ttf */; };
+		AD45CD59DB15454AA3393B99 /* GilroyBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 393212EF83784D1FAAE15C7D /* GilroyBold.ttf */; };
+		00F8371BE3AA402AA6A5AE11 /* GilroyBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 83AE592B3E9046B68DC2F561 /* GilroyBoldItalic.ttf */; };
+		6B536351A82046AAB313A37A /* GilroyExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3300901B15EC443C89AF1162 /* GilroyExtraBold.ttf */; };
+		43D7652003804C1E8F40CB1F /* GilroyExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 527D8FE52A2F4607A59E784D /* GilroyExtraBoldItalic.ttf */; };
+		AEC8449E38F24E719C17024B /* GilroyHeavy.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7EF5DC557FA245C5B685CEE9 /* GilroyHeavy.ttf */; };
+		1E70DFE527974E92889FE061 /* GilroyHeavyItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 458439F478F94BFFB17D698D /* GilroyHeavyItalic.ttf */; };
+		D38DD139541A406CA989BC13 /* GilroyLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 231F20C638C24DA2BE4B5F09 /* GilroyLight.ttf */; };
+		012CB4C05965414CBAF1C3C0 /* GilroyLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1DA3504A83B54A4EB0D471DB /* GilroyLightItalic.ttf */; };
+		EE68AFE51DAC4F1EAEDBED22 /* GilroyMedium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9E93FD5CA11E47A7B7E440AC /* GilroyMedium.ttf */; };
+		3F999EE8332D47E398A39AF2 /* GilroyMediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 17D65D5B299842D4A6A9D3D3 /* GilroyMediumItalic.ttf */; };
+		AF5DD207A853479182B6E08E /* GilroyRegular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0057D27AE9E949D5AEA8C06E /* GilroyRegular.ttf */; };
+		4992D168DEC1401484BEEC2E /* GilroyRegularItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E26D0F75B80C48A7AC830DC0 /* GilroyRegularItalic.ttf */; };
+		B442D06A99124298971C1AFF /* GilroySemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C59F7FC8E4EE468B87C7C12E /* GilroySemiBold.ttf */; };
+		9B1F840BA6104274B9D3E45E /* GilroySemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 61018E8D40464F4DBE2FAAF9 /* GilroySemiBoldItalic.ttf */; };
+		85F76DB4507B4086A8080DC1 /* GilroyThin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9BA8960D98104717A373B616 /* GilroyThin.ttf */; };
+		B0D11FF095BA48B9A7BF8164 /* GilroyThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1DE3B45863954A68A797C520 /* GilroyThinItalic.ttf */; };
+		D7EBE2E64AEC49DFA56A647E /* GilroyUltraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8CA002A58E85486A97EC1221 /* GilroyUltraLight.ttf */; };
+		32961D7F5F8B4137ACAE5035 /* GilroyUltraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 555090AC2A89441FA4A3F770 /* GilroyUltraLightItalic.ttf */; };
+		C028F986321A494FA6240769 /* PoppinsBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A0C27AB8BA554A8EA2396FED /* PoppinsBold.ttf */; };
+		17B4A6646DBA4109ACDE7D4E /* PoppinsExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 46D3696A13E54CAEA8012F38 /* PoppinsExtraLight.ttf */; };
+		BB134DA99BB54E24B0EBE0E3 /* PoppinsMedium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1F424C04534B491CBD6EBCC7 /* PoppinsMedium.ttf */; };
+		A66975DC6AB24C95A493AAB6 /* PoppinsRegular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E97A1F06CC224A81B5FD52EF /* PoppinsRegular.ttf */; };
+		2833606BA4494DE0AE371F02 /* PoppinsSemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7AFF0496C1BF48B88946C930 /* PoppinsSemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,6 +70,31 @@
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = groccer/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		89C6BE57DB24E9ADA2F236DE /* Pods-groccer-groccerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-groccer-groccerTests.release.xcconfig"; path = "Target Support Files/Pods-groccer-groccerTests/Pods-groccer-groccerTests.release.xcconfig"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		9EC0A482EE7F456EBE2BFBDE /* GilroyBlack.ttf */ = {isa = PBXFileReference; name = "GilroyBlack.ttf"; path = "../src/assets/fonts/GilroyBlack.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		00C669A6E1DB4393A0E5B400 /* GilroyBlackItalic.ttf */ = {isa = PBXFileReference; name = "GilroyBlackItalic.ttf"; path = "../src/assets/fonts/GilroyBlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		393212EF83784D1FAAE15C7D /* GilroyBold.ttf */ = {isa = PBXFileReference; name = "GilroyBold.ttf"; path = "../src/assets/fonts/GilroyBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		83AE592B3E9046B68DC2F561 /* GilroyBoldItalic.ttf */ = {isa = PBXFileReference; name = "GilroyBoldItalic.ttf"; path = "../src/assets/fonts/GilroyBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3300901B15EC443C89AF1162 /* GilroyExtraBold.ttf */ = {isa = PBXFileReference; name = "GilroyExtraBold.ttf"; path = "../src/assets/fonts/GilroyExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		527D8FE52A2F4607A59E784D /* GilroyExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "GilroyExtraBoldItalic.ttf"; path = "../src/assets/fonts/GilroyExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7EF5DC557FA245C5B685CEE9 /* GilroyHeavy.ttf */ = {isa = PBXFileReference; name = "GilroyHeavy.ttf"; path = "../src/assets/fonts/GilroyHeavy.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		458439F478F94BFFB17D698D /* GilroyHeavyItalic.ttf */ = {isa = PBXFileReference; name = "GilroyHeavyItalic.ttf"; path = "../src/assets/fonts/GilroyHeavyItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		231F20C638C24DA2BE4B5F09 /* GilroyLight.ttf */ = {isa = PBXFileReference; name = "GilroyLight.ttf"; path = "../src/assets/fonts/GilroyLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1DA3504A83B54A4EB0D471DB /* GilroyLightItalic.ttf */ = {isa = PBXFileReference; name = "GilroyLightItalic.ttf"; path = "../src/assets/fonts/GilroyLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9E93FD5CA11E47A7B7E440AC /* GilroyMedium.ttf */ = {isa = PBXFileReference; name = "GilroyMedium.ttf"; path = "../src/assets/fonts/GilroyMedium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		17D65D5B299842D4A6A9D3D3 /* GilroyMediumItalic.ttf */ = {isa = PBXFileReference; name = "GilroyMediumItalic.ttf"; path = "../src/assets/fonts/GilroyMediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0057D27AE9E949D5AEA8C06E /* GilroyRegular.ttf */ = {isa = PBXFileReference; name = "GilroyRegular.ttf"; path = "../src/assets/fonts/GilroyRegular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E26D0F75B80C48A7AC830DC0 /* GilroyRegularItalic.ttf */ = {isa = PBXFileReference; name = "GilroyRegularItalic.ttf"; path = "../src/assets/fonts/GilroyRegularItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C59F7FC8E4EE468B87C7C12E /* GilroySemiBold.ttf */ = {isa = PBXFileReference; name = "GilroySemiBold.ttf"; path = "../src/assets/fonts/GilroySemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		61018E8D40464F4DBE2FAAF9 /* GilroySemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "GilroySemiBoldItalic.ttf"; path = "../src/assets/fonts/GilroySemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9BA8960D98104717A373B616 /* GilroyThin.ttf */ = {isa = PBXFileReference; name = "GilroyThin.ttf"; path = "../src/assets/fonts/GilroyThin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1DE3B45863954A68A797C520 /* GilroyThinItalic.ttf */ = {isa = PBXFileReference; name = "GilroyThinItalic.ttf"; path = "../src/assets/fonts/GilroyThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8CA002A58E85486A97EC1221 /* GilroyUltraLight.ttf */ = {isa = PBXFileReference; name = "GilroyUltraLight.ttf"; path = "../src/assets/fonts/GilroyUltraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		555090AC2A89441FA4A3F770 /* GilroyUltraLightItalic.ttf */ = {isa = PBXFileReference; name = "GilroyUltraLightItalic.ttf"; path = "../src/assets/fonts/GilroyUltraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A0C27AB8BA554A8EA2396FED /* PoppinsBold.ttf */ = {isa = PBXFileReference; name = "PoppinsBold.ttf"; path = "../src/assets/fonts/PoppinsBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		46D3696A13E54CAEA8012F38 /* PoppinsExtraLight.ttf */ = {isa = PBXFileReference; name = "PoppinsExtraLight.ttf"; path = "../src/assets/fonts/PoppinsExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1F424C04534B491CBD6EBCC7 /* PoppinsMedium.ttf */ = {isa = PBXFileReference; name = "PoppinsMedium.ttf"; path = "../src/assets/fonts/PoppinsMedium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E97A1F06CC224A81B5FD52EF /* PoppinsRegular.ttf */ = {isa = PBXFileReference; name = "PoppinsRegular.ttf"; path = "../src/assets/fonts/PoppinsRegular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7AFF0496C1BF48B88946C930 /* PoppinsSemiBold.ttf */ = {isa = PBXFileReference; name = "PoppinsSemiBold.ttf"; path = "../src/assets/fonts/PoppinsSemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -124,6 +174,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				BA4C765B684F4ED4B224C720 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -149,6 +200,39 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		BA4C765B684F4ED4B224C720 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				9EC0A482EE7F456EBE2BFBDE /* GilroyBlack.ttf */,
+				00C669A6E1DB4393A0E5B400 /* GilroyBlackItalic.ttf */,
+				393212EF83784D1FAAE15C7D /* GilroyBold.ttf */,
+				83AE592B3E9046B68DC2F561 /* GilroyBoldItalic.ttf */,
+				3300901B15EC443C89AF1162 /* GilroyExtraBold.ttf */,
+				527D8FE52A2F4607A59E784D /* GilroyExtraBoldItalic.ttf */,
+				7EF5DC557FA245C5B685CEE9 /* GilroyHeavy.ttf */,
+				458439F478F94BFFB17D698D /* GilroyHeavyItalic.ttf */,
+				231F20C638C24DA2BE4B5F09 /* GilroyLight.ttf */,
+				1DA3504A83B54A4EB0D471DB /* GilroyLightItalic.ttf */,
+				9E93FD5CA11E47A7B7E440AC /* GilroyMedium.ttf */,
+				17D65D5B299842D4A6A9D3D3 /* GilroyMediumItalic.ttf */,
+				0057D27AE9E949D5AEA8C06E /* GilroyRegular.ttf */,
+				E26D0F75B80C48A7AC830DC0 /* GilroyRegularItalic.ttf */,
+				C59F7FC8E4EE468B87C7C12E /* GilroySemiBold.ttf */,
+				61018E8D40464F4DBE2FAAF9 /* GilroySemiBoldItalic.ttf */,
+				9BA8960D98104717A373B616 /* GilroyThin.ttf */,
+				1DE3B45863954A68A797C520 /* GilroyThinItalic.ttf */,
+				8CA002A58E85486A97EC1221 /* GilroyUltraLight.ttf */,
+				555090AC2A89441FA4A3F770 /* GilroyUltraLightItalic.ttf */,
+				A0C27AB8BA554A8EA2396FED /* PoppinsBold.ttf */,
+				46D3696A13E54CAEA8012F38 /* PoppinsExtraLight.ttf */,
+				1F424C04534B491CBD6EBCC7 /* PoppinsMedium.ttf */,
+				E97A1F06CC224A81B5FD52EF /* PoppinsRegular.ttf */,
+				7AFF0496C1BF48B88946C930 /* PoppinsSemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -245,6 +329,31 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				35EB5012D9EF44F287BC90E5 /* GilroyBlack.ttf in Resources */,
+				39002678B3A744B1A610C2BC /* GilroyBlackItalic.ttf in Resources */,
+				AD45CD59DB15454AA3393B99 /* GilroyBold.ttf in Resources */,
+				00F8371BE3AA402AA6A5AE11 /* GilroyBoldItalic.ttf in Resources */,
+				6B536351A82046AAB313A37A /* GilroyExtraBold.ttf in Resources */,
+				43D7652003804C1E8F40CB1F /* GilroyExtraBoldItalic.ttf in Resources */,
+				AEC8449E38F24E719C17024B /* GilroyHeavy.ttf in Resources */,
+				1E70DFE527974E92889FE061 /* GilroyHeavyItalic.ttf in Resources */,
+				D38DD139541A406CA989BC13 /* GilroyLight.ttf in Resources */,
+				012CB4C05965414CBAF1C3C0 /* GilroyLightItalic.ttf in Resources */,
+				EE68AFE51DAC4F1EAEDBED22 /* GilroyMedium.ttf in Resources */,
+				3F999EE8332D47E398A39AF2 /* GilroyMediumItalic.ttf in Resources */,
+				AF5DD207A853479182B6E08E /* GilroyRegular.ttf in Resources */,
+				4992D168DEC1401484BEEC2E /* GilroyRegularItalic.ttf in Resources */,
+				B442D06A99124298971C1AFF /* GilroySemiBold.ttf in Resources */,
+				9B1F840BA6104274B9D3E45E /* GilroySemiBoldItalic.ttf in Resources */,
+				85F76DB4507B4086A8080DC1 /* GilroyThin.ttf in Resources */,
+				B0D11FF095BA48B9A7BF8164 /* GilroyThinItalic.ttf in Resources */,
+				D7EBE2E64AEC49DFA56A647E /* GilroyUltraLight.ttf in Resources */,
+				32961D7F5F8B4137ACAE5035 /* GilroyUltraLightItalic.ttf in Resources */,
+				C028F986321A494FA6240769 /* PoppinsBold.ttf in Resources */,
+				17B4A6646DBA4109ACDE7D4E /* PoppinsExtraLight.ttf in Resources */,
+				BB134DA99BB54E24B0EBE0E3 /* PoppinsMedium.ttf in Resources */,
+				A66975DC6AB24C95A493AAB6 /* PoppinsRegular.ttf in Resources */,
+				2833606BA4494DE0AE371F02 /* PoppinsSemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
