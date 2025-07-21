@@ -1,5 +1,12 @@
-import {ImageBackground, StyleSheet, Text, View} from 'react-native';
-import React from 'react';
+import {
+  ActivityIndicator,
+  Animated,
+  ImageBackground,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
+import React, {useEffect, useRef, useState} from 'react';
 import {
   widthPercentageToDP as wp,
   heightPercentageToDP as hp,
@@ -13,6 +20,9 @@ import Video from 'react-native-video';
 
 const WelcomeScreen = () => {
   const navigation = useNavigation();
+  const [isBuffering, setIsBuffering] = useState(true);
+  const fadeAnim = useRef(new Animated.Value(0)).current;
+
   return (
     // <ImageBackground
     //   style={{flex: 1, justifyContent: 'center'}}
@@ -37,15 +47,36 @@ const WelcomeScreen = () => {
     // </ImageBackground>
     <View style={styles.main}>
       <Video
-        source={{uri: '../assets/video/onboard-img.mp4'}} // Replace with your video URI or local file
+        source={require('../assets/video/onboard-img.mp4')}
         style={StyleSheet.absoluteFill}
-        resizeMode="contain"
-        repeat
+        resizeMode="cover"
+        repeat={true}
         muted
-        fullscreen
-        playWhenInactive={false}
-        playInBackground={true}
+        // controls={true}
+        paused={false}
+        playWhenInactive={true}
+        playInBackground={false}
+        ignoreSilentSwitch="obey"
+        // onBuffer={({isBuffering}) => setIsBuffering(isBuffering)}
       />
+      {/* {isBuffering && <ActivityIndicator size={'large'} color={'black'} />} */}
+      <View style={styles.centercon}>
+        <MainIcon />
+        <Text style={styles.headertext}>Welcome</Text>
+        <Text style={styles.headertext}>To Our Store</Text>
+        <Text style={styles.bottomtext}>
+          Get your groceries in as fast as one hour
+        </Text>
+        <View style={{marginTop: hp('10%')}} />
+        <Custombutton
+          color={appColors.maincolor}
+          text={'Get Started'}
+          textclr={appColors.txtwhite}
+          onpress={() => {
+            navigation.navigate('connect');
+          }}
+        />
+      </View>
     </View>
   );
 };
@@ -57,9 +88,11 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   centercon: {
-    alignItems: 'center',
-    justifyContent: 'center',
     top: hp('20%'),
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 1,
   },
   headertext: {
     color: appColors.txtwhite,

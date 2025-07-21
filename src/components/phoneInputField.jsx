@@ -1,16 +1,37 @@
-import React, { useState } from 'react';
-import { View, TextInput, StyleSheet, KeyboardAvoidingView, Platform } from 'react-native';
+import React, {useState} from 'react';
+import {
+  View,
+  TextInput,
+  StyleSheet,
+  KeyboardAvoidingView,
+  Platform,
+  Alert,
+} from 'react-native';
 import CountryFlag from 'react-native-country-flag';
-import { PhoneNumberUtil } from 'google-libphonenumber';
+import {PhoneNumberUtil} from 'google-libphonenumber';
+import {useNavigation} from '@react-navigation/native';
 
 const phoneUtil = PhoneNumberUtil.getInstance();
 
-const PhoneInputField = ({ placeholder,inputText,height,width,flagstyle,placeholderTextColor }) => {
+const PhoneInputField = ({
+  placeholder,
+  inputText,
+  height,
+  width,
+  flagstyle,
+  placeholderTextColor,
+}) => {
   const [phoneNumber, setPhoneNumber] = useState('');
   const [country, setCountry] = useState(null);
+  const navigation = useNavigation();
 
-  const handlePhoneNumberChange = (number) => {
+  const handlePhoneNumberChange = number => {
     setPhoneNumber(number);
+    if (number.length === 10) {
+      navigation.navigate('mobilenumber', {phone: number});
+    } else {
+      Alert.alert('Please enter correct phone Number');
+    }
 
     try {
       // Parse the phone number to get the country
@@ -25,11 +46,14 @@ const PhoneInputField = ({ placeholder,inputText,height,width,flagstyle,placehol
   return (
     <KeyboardAvoidingView
       behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-      keyboardVerticalOffset={Platform.OS === 'ios' ? 60 : 0}
-    >
-      <View style={[styles.inputContainer,{height:height,width:width}]}>
+      keyboardVerticalOffset={Platform.OS === 'ios' ? 60 : 0}>
+      <View style={[styles.inputContainer, {height: height, width: width}]}>
         {country && (
-          <CountryFlag isoCode={country.toLowerCase()} size={25} style={flagstyle} />
+          <CountryFlag
+            isoCode={country.toLowerCase()}
+            size={25}
+            style={flagstyle}
+          />
         )}
         <TextInput
           style={inputText}
@@ -37,7 +61,7 @@ const PhoneInputField = ({ placeholder,inputText,height,width,flagstyle,placehol
           placeholderTextColor={placeholderTextColor}
           keyboardType="phone-pad"
           value={phoneNumber}
-          onChangeText={handlePhoneNumberChange}          
+          onChangeText={handlePhoneNumberChange}
         />
       </View>
     </KeyboardAvoidingView>
@@ -48,7 +72,6 @@ const styles = StyleSheet.create({
   inputContainer: {
     flexDirection: 'row',
     alignItems: 'flex-start',
-    borderBottomWidth:0.2,
     borderRadius: 5,
     paddingHorizontal: 10,
     paddingVertical: 5,

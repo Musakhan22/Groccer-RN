@@ -57,7 +57,7 @@ const OnboardingScreen = () => {
             textcolor={appColors.txtwhite}
             icon={'facebook-official'}
             iconclr={appColors.txtwhite}
-            onpress={null}
+            onpress={() => {}}
           />
         </View>
       </ScrollView>
@@ -93,9 +93,9 @@ const styles = StyleSheet.create({
     textAlignVertical: 'bottom',
     fontFamily: 'GilroyMedium',
     fontSize: hp('1.8%'),
-    // borderWidth: 2,
-    width: wp('50%'),
-    // height: hp('5%'),
+    width: wp('90%'),
+    borderBottomWidth: 0.4,
+    borderBottomColor: appColors.greylight,
   },
   inputheadertxt: {
     color: appColors.txtgreydark,

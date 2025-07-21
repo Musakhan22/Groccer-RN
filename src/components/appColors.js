@@ -9,6 +9,7 @@ const appColors = {
   txtgreydark: '#7C7C7C',
   lightblue: '#5383EC',
   darkblue: '#4A66AC',
+  greylight: '#E2E2E2',
 };
 
 export default appColors;
