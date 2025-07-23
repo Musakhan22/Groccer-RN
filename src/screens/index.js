@@ -2,5 +2,13 @@ import WelcomeScreen from './welcomeScreen';
 import SplashScreen from './splashScreen';
 import OnboardingScreen from './auth/onboardingScreen';
 import MobileNumberScreen from './auth/mobileNumberScreen';
-
-export {WelcomeScreen, SplashScreen, OnboardingScreen, MobileNumberScreen};
+import OtpInputScreen from './auth/OtpInputScreen';
+import LocationInputScreen from './auth/locationInputScreen';
+export {
+  WelcomeScreen,
+  SplashScreen,
+  OnboardingScreen,
+  MobileNumberScreen,
+  OtpInputScreen,
+  LocationInputScreen,
+};

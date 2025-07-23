@@ -1,6 +1,3 @@
-import {View, Text} from 'react-native';
-import React from 'react';
-
 const appColors = {
   maincolor: '#53B175',
   txtwhite: '#ffffff',

@@ -30,16 +30,7 @@ const PhoneInputField = ({
     if (number.length === 10) {
       navigation.navigate('mobilenumber', {phone: number});
     } else {
-      Alert.alert('Please enter correct phone Number');
-    }
-
-    try {
-      // Parse the phone number to get the country
-      const parsedNumber = phoneUtil.parse(number);
-      const detectedCountry = phoneUtil.getRegionCodeForNumber(parsedNumber);
-      setCountry(detectedCountry);
-    } catch (error) {
-      setCountry(null); // Reset if invalid phone number
+      // Alert.alert('Please enter correct phone Number');
     }
   };
 
@@ -49,11 +40,7 @@ const PhoneInputField = ({
       keyboardVerticalOffset={Platform.OS === 'ios' ? 60 : 0}>
       <View style={[styles.inputContainer, {height: height, width: width}]}>
         {country && (
-          <CountryFlag
-            isoCode={country.toLowerCase()}
-            size={25}
-            style={flagstyle}
-          />
+          <CountryFlag isoCode={country.toLowerCase()} size={25} style={{}} />
         )}
         <TextInput
           style={inputText}
@@ -62,6 +49,7 @@ const PhoneInputField = ({
           keyboardType="phone-pad"
           value={phoneNumber}
           onChangeText={handlePhoneNumberChange}
+          autoFocus={true}
         />
       </View>
     </KeyboardAvoidingView>

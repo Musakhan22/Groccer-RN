@@ -26,7 +26,9 @@ const OnboardingScreen = () => {
       <ScrollView style={{flex: 1}}>
         <Image source={require('../../assets/images/coverimg.png')} />
         <View style={styles.titlecon}>
-          <Text style={styles.titletxt}>Get your groceries with groccer</Text>
+          <Text style={styles.titletxt}>
+            Grocerr the ultimate grocery partner
+          </Text>
         </View>
         {/* <Text style={styles.inputheadertxt}>Mobile Number</Text> */}
         <View style={styles.inputcon}>
