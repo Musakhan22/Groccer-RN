@@ -31,42 +31,38 @@ const OtpInputScreen = () => {
   };
   return (
     <View style={styles.main}>
-      <KeyboardAvoidingView
-        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-        style={{flex: 1}}
-        keyboardVerticalOffset={20}>
-        <View style={styles.header}>
-          <BackButtonComponent />
+      <View style={styles.header}>
+        <BackButtonComponent />
+      </View>
+      <ScrollView
+        contentContainerStyle={{flexGrow: 1}}
+        keyboardShouldPersistTaps="handled"
+        automaticallyAdjustKeyboardInsets={true}>
+        <View style={styles.titlecon}>
+          <Text style={styles.titletxt}>Enter your 4-digit code</Text>
         </View>
-        <ScrollView
-          contentContainerStyle={{flexGrow: 1}}
-          keyboardShouldPersistTaps="handled">
-          <View style={styles.titlecon}>
-            <Text style={styles.titletxt}>Enter your 4-digit code</Text>
-          </View>
-          <View style={styles.middleCon}>
-            <Text style={styles.resendText}>Resend Code</Text>
-            <TouchableOpacity
-              style={styles.buttoncontainer}
-              onPress={() => {
-                navigation.navigate('locationScreen');
-              }}>
-              <Text style={styles.buttontext}>{'>'}</Text>
-            </TouchableOpacity>
-          </View>
-          <Text style={styles.inputext}>Code</Text>
-          <View style={[styles.inputContainer]}>
-            <TextInput
-              style={styles.inputStyle}
-              placeholder={'- - - -'}
-              placeholderTextColor={appColors.txtgreydark}
-              keyboardType="phone-pad"
-              value={phoneNumber}
-              onChangeText={value => handlePhoneNumberChange(value)}
-            />
-          </View>
-        </ScrollView>
-      </KeyboardAvoidingView>
+        <View style={styles.middleCon}>
+          <Text style={styles.resendText}>Resend Code</Text>
+          <TouchableOpacity
+            style={styles.buttoncontainer}
+            onPress={() => {
+              navigation.navigate('locationScreen');
+            }}>
+            <Text style={styles.buttontext}>{'>'}</Text>
+          </TouchableOpacity>
+        </View>
+        <Text style={styles.inputext}>Code</Text>
+        <View style={[styles.inputContainer]}>
+          <TextInput
+            style={styles.inputStyle}
+            placeholder={'- - - -'}
+            placeholderTextColor={appColors.txtgreydark}
+            keyboardType="phone-pad"
+            value={phoneNumber}
+            onChangeText={value => handlePhoneNumberChange(value)}
+          />
+        </View>
+      </ScrollView>
     </View>
   );
 };

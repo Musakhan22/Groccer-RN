@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "327116238260",
+    "project_id": "grocerr-b10c2",
+    "storage_bucket": "grocerr-b10c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327116238260:android:98d340e2bbbef6849d16e1",
+        "android_client_info": {
+          "package_name": "com.groccer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "327116238260-u804tko0q19cqd3u1r9l4e573624ccgc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.groccer",
+            "certificate_hash": "f7ec756ff5dff30471657f6f964fbf4fff5cc73d"
+          }
+        },
+        {
+          "client_id": "327116238260-67ck99hck9t9o17rq7d0kh22sr8562no.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJyxTDeKTLRuLe9Ubz9kUlg61q2EjeGuM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "327116238260-67ck99hck9t9o17rq7d0kh22sr8562no.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

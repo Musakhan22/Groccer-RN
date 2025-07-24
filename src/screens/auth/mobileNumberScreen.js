@@ -15,20 +15,59 @@ import {
   heightPercentageToDP as hp,
 } from 'react-native-responsive-screen';
 
+import USFLAG from '../../assets/svg/icons/USFlagIcon.svg';
 import appColors from '../../components/appColors';
 import BackButtonComponent from '../../components/backButtonComponent';
-import CountryFlag from 'react-native-country-flag';
+import {CountryCodes} from '../../config/DummyData';
 
 const MobileNumberScreen = () => {
   const navigation = useNavigation();
   const [phoneNumber, setPhoneNumber] = useState('');
+  const [code, setCode] = useState('');
+  const [Flag, setFlag] = useState(null);
   const inputref = useRef(null);
+
+  function extractCallingCode(fullNumber) {
+    // Sort codes by length to match longest first (e.g., '+1', '+44', '+420')
+    const sortedCodes = CountryCodes.map(c => c.callingCode).sort(
+      (a, b) => b.length - a.length,
+    );
+    for (let code of sortedCodes) {
+      if (fullNumber.startsWith(code)) {
+        return code;
+      }
+    }
+
+    return null;
+  }
   const handlePhoneNumberChange = number => {
     setPhoneNumber(number);
-    if (phoneNumber.length === 10) {
-      Keyboard.dismiss();
+    const code = extractCallingCode(number);
+    console.log('COde', code);
+
+    setCode(code);
+    if (!code) {
+      console.log('ENTER complete number');
+    } else {
+      const flag = selectNumberIcon(code);
+      console.log('Flag', flag);
+      setFlag(flag);
     }
   };
+  function selectNumberIcon(code) {
+    switch (code) {
+      case '+1':
+        return USFLAG;
+      case '+44':
+        return USFLAG;
+      case '+49':
+        return USFLAG;
+      case '+92':
+        return USFLAG;
+      default:
+        return null;
+    }
+  }
 
   return (
     <View style={styles.main}>
@@ -51,7 +90,7 @@ const MobileNumberScreen = () => {
         keyboardVerticalOffset={Platform.OS === 'ios' ? 60 : 0}>
         <Text style={styles.inputext}>Mobile Number</Text>
         <View style={[styles.inputContainer]}>
-          <CountryFlag isoCode={'de'} size={25} />
+          {/* <Flag /> */}
           <TextInput
             style={styles.inputStyle}
             ref={inputref}
