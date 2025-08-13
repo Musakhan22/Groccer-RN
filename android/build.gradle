@@ -1,23 +1,39 @@
+allprojects {
+    configurations.all {
+        resolutionStrategy.force "androidx.core:core:1.15.0"
+        resolutionStrategy.force "androidx.core:core-ktx:1.15.0"
+    }
+}
 buildscript {
+    buildscript {
+        configurations.all {
+            resolutionStrategy.eachDependency { details ->
+                if (details.requested.group == "com.android.tools.build" &&
+                        details.requested.name == "gradle" &&
+                        details.requested.version != "8.4.0") {
+                    details.useVersion("8.4.0")
+                }
+            }
+        }
+    }
+
     ext {
         buildToolsVersion = "35.0.0"
         minSdkVersion = 23
         compileSdkVersion = 35
         targetSdkVersion = 35
         ndkVersion = "25.1.8937393"
-        kotlinVersion = "2.0.20"
+        kotlinVersion = "1.9.24"
     }
     repositories {
         google()
         mavenCentral()
     }
     dependencies {
+        classpath('com.android.tools.build:gradle:8.4.0')
         // classpath("com.android.tools.build:gradle")
-        classpath('com.android.tools.build:gradle:8.6.0')
-        // classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
-        classpath('org.jetbrains.kotlin:kotlin-gradle-plugin')
         classpath("com.facebook.react:react-native-gradle-plugin")
-        classpath('com.google.gms:google-services:4.4.3')
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
     }
 }
 
