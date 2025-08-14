@@ -1551,27 +1551,8 @@ PODS:
     - Firebase/Auth (= 11.15.0)
     - React-Core
     - RNFBApp
-  - RNGestureHandler (2.27.2):
-    - DoubleConversion
-    - glog
-    - RCT-Folly (= 2024.01.01.00)
-    - RCTRequired
-    - RCTTypeSafety
+  - RNGestureHandler (2.9.0):
     - React-Core
-    - React-debug
-    - React-Fabric
-    - React-featureflags
-    - React-graphics
-    - React-ImageManager
-    - React-jsi
-    - React-NativeModulesApple
-    - React-RCTFabric
-    - React-rendererdebug
-    - React-utils
-    - ReactCodegen
-    - ReactCommon/turbomodule/bridging
-    - ReactCommon/turbomodule/core
-    - Yoga
   - RNScreens (4.13.1):
     - DoubleConversion
     - glog
@@ -1869,63 +1850,63 @@ SPEC CHECKSUMS:
   React-Core: cf3e0c4ade7cb653f987a4a683e0d09792017729
   React-CoreModules: f7ab1179f615f46a89d81955828f139888c37504
   React-cxxreact: b8e9a627b90da953a8f2b436ff05d8e30fdf1b2d
-  React-debug: 4a91c177b5b2efcc546fb50bc2f676f3f589efab
-  React-defaultsnativemodule: 18a301f85d787067467aab43c85494bd7bfb6f8d
-  React-domnativemodule: 56c8c93c7cabdad8350d2f6d7397bfef17f6bf7d
-  React-Fabric: 18691c2b9f9fc49c56fa9d2112b749c69d14ff30
-  React-FabricComponents: 9aa4205f2fdb963ffa78b06d2d88fe20912654ac
-  React-FabricImage: 2d210c08d68ff5f90a2c5adcfdd8d06db29be3bb
-  React-featureflags: 37a78859ad71db758e2efdcbdb7384afefa8701e
-  React-featureflagsnativemodule: f1a459bd0a99f966d23541dc9acbd608a7ba5b9b
-  React-graphics: 8629b5a56829ffd732114d531181587c9febc38b
-  React-idlecallbacksnativemodule: 2bd564d5e7f1cc38f8d61dac9ca282bb47ecf9d9
-  React-ImageManager: 8f3f1e37eb40c6d629e7b20d4c099a0f7f8d9c89
+  React-debug: 153b1899b6d9e2fde855577e1cd615f7448a03ac
+  React-defaultsnativemodule: 11e69b73726fe088d1fb8bd15880abf9a74885f8
+  React-domnativemodule: 63c434365f4c9e82916fec5fc6c044189f017fff
+  React-Fabric: 2ad81d5a03f19dc4f72e0809108ffdd4fa9e4f3a
+  React-FabricComponents: 1f7d9109e020ce158863aa568d0388cfa8aba24e
+  React-FabricImage: 4e6e49141f68b1bb21649c28ac3340c31a550d61
+  React-featureflags: 357423aa521ff01107895810f8d9758f8147d64d
+  React-featureflagsnativemodule: fde0278c76c083c722bd8c4005e3cd5e5261ef9a
+  React-graphics: 7cd3c1886d93d398b4463c5c494aee41d87332f8
+  React-idlecallbacksnativemodule: c6b66c4f5c358a0b5abf90f41d36a42603f2c23f
+  React-ImageManager: 36604fa03c872882ca4d9c072300d48ef1daeead
   React-jsc: c67160bf042272f1436a550a7a678c5ad26896a1
-  React-jserrorhandler: 78a484802060c7ced1c7ac6142adbb34b1aa3070
+  React-jserrorhandler: c9e27130782ed66ea650e472249578a1f02f287b
   React-jsi: e62b33ad7f2fa2a9e340d3b761cca4c3a92ecf8e
   React-jsiexecutor: bfdeaeecb44335177cd37cd5cd659ffd09f126f5
-  React-jsinspector: f2d8c683cace4ae65cc2044c7443e01716910dba
-  React-jsitracing: a9d90572f615d78f661f73ce9b7fb165b12f982b
+  React-jsinspector: 2a068905ae4945d0513d142fc08b46551b502706
+  React-jsitracing: 7a42b73813a9b32c82553a33f2fd65fbe113b9e7
   React-logger: 62e11ad27cfcff0fcbfc5df93094f138ad5dd7fe
-  React-Mapbuffer: 4a9b9131acbd8326b1f0e768d0ad63d981a4a92f
-  React-microtasksnativemodule: ccc417be864683a4d582c47743195fee8d180b5a
+  React-Mapbuffer: 9f1c73f53cb27bba0d913545c0ae14c6f0e6e865
+  React-microtasksnativemodule: 5c87f0fd7499d0f64f0676d494d18e3926b0c604
   react-native-safe-area-context: 0f7bf11598f9a61b7ceac8dc3f59ef98697e99e1
-  react-native-video: 0e1a3af0bc057c1598faa4c13049cfae2eee5c30
-  React-nativeconfig: 57781b79e11d5af7573e6f77cbf1143b71802a6d
-  React-NativeModulesApple: 9a09e473e9682681756741cd6bc0e0a1e46549b1
+  react-native-video: 6c112e44801d65039f1c917b260c6de2d1bb7a8a
+  React-nativeconfig: 5fc2b05a590eb704128f5a4fc8ea6fa7b847e6e8
+  React-NativeModulesApple: 944a388af0d338bdaa4bf6bf5fa414990a5724ba
   React-perflogger: 8a360ccf603de6ddbe9ff8f54383146d26e6c936
-  React-performancetimeline: cb79124751b0ab0f1e5fbd5a4ab6d4cf5f1ef0e9
+  React-performancetimeline: a7b8ec1bbcb298ad4d5f1b4e8c9d5e5bea2ff4a0
   React-RCTActionSheet: 1c0e26a88eec41215089cf4436e38188cfe9f01a
   React-RCTAnimation: 6f9c39d1fa9bb0dc3d906c7054466ceb0e773f39
   React-RCTAppDelegate: bd20d5b9f17c1e02f36b8b50f85d96731d376756
   React-RCTBlob: 5a5094bc279de2411c2e12156740ff4c4fa87fe2
-  React-RCTFabric: f5a98dd8c04ac614ebe0b533eb9d0971efa273eb
+  React-RCTFabric: 4ada3028fc2674792402e2793708e92feebf3b66
   React-RCTImage: 57549e2ed9f9937de393bbdbd36f3f1fba72b247
   React-RCTLinking: 0cad37249277ff873b6cf0bc699c8d0d9d596347
   React-RCTNetwork: 1bf1a288cf83be92d9bae971ef059046e22ff801
   React-RCTSettings: 105953080f8c0350d79557c61c6180b5f15c974f
   React-RCTText: 6828703d3638ff371ee055618dc540298ed7e7da
   React-RCTVibration: 201c9f5e4ce7f2980757f4b49366d641a67ca2aa
-  React-rendererconsistency: ee0d6f1b4420e1ad5bb01c02170e7ecbd278e307
-  React-rendererdebug: 01d6526386b22e5cf5c7cbcb3984c2e7f21a624a
-  React-rncore: 7ffc5be03adbf0a5cbf1b654483f487a899cff08
-  React-RuntimeApple: d92e90ada41cd38804b279b4422d25726265b596
-  React-RuntimeCore: 88bd5a39bff20c3186e208badf771b1ce7e1650c
+  React-rendererconsistency: c6085ef7593a14a3ca07b82c533e8ce368403748
+  React-rendererdebug: 74c09e31edec0a56014accf331fef76e576cf3ca
+  React-rncore: 14846f4dd48ba5056b11ab89f4a5498f6f02f20f
+  React-RuntimeApple: 122d127ef557bbe039736d774c03eeb1e39ec3f3
+  React-RuntimeCore: f9699aced6986bbddcdbe7fd61db385c047220c8
   React-runtimeexecutor: 5bb52479abf8081086afb0397dc33dc97202a439
-  React-runtimescheduler: 7add16e8aadb253a25c68e254774d7e98a6b563c
-  React-utils: f468f00263b0933b3c7ddad6b4fcdabdf64c03e8
-  ReactCodegen: 4b5d4cbd6127e2145938f84d843c8a1c995773bc
-  ReactCommon: dc61f785340da60e57d469e2617f128e6a1cf7d5
+  React-runtimescheduler: 6c631ee79ccfc38869d006a6d7bbfa497dd10d6e
+  React-utils: 79242395f1e37154ea56e910a4740e88ec8d1241
+  ReactCodegen: 660e888e202d409b02762ae6fa47ad853671a501
+  ReactCommon: 85fd7233e44df7b2d1ce08a1c905aa226bbb48e1
   RecaptchaInterop: 11e0b637842dfb48308d242afc3f448062325aba
   RNFBApp: 90cf0209fb8f0460ab069a7de857d7ec851c8476
   RNFBAuth: 7a28922f8ae64c5079211ca7af299c9842206839
-  RNGestureHandler: 3ec6ebe197b95f0dc2a99bb00c3a3c95d7b27460
-  RNScreens: 53d261ba6a52ef9e2c473f321daca993123dbd37
+  RNGestureHandler: 5fe9e4f847b51d8cc9006cec6c7dc6718dd82809
+  RNScreens: 5434ccf850a01a919598cf4a9a03702316511bb4
   RNSVG: e3ad69848b6357587545e0a49628b1148acf082c
-  RNVectorIcons: 341d7033cfee272ff6563fa797a938abe77a6cda
+  RNVectorIcons: 5e898bd25654d2d9a925c0168e8695994e2af9aa
   SocketRocket: abac6f5de4d4d62d24e11868d7a2f427e0ef940d
-  Yoga: a1d7895431387402a674fd0d1c04ec85e87909b8
+  Yoga: 36d44f1d31d7c11be1067e5c7a70a12c2eed355c
 
-PODFILE CHECKSUM: 68e31dc0cec153ef009607c6bf77d604aeb84e20
+PODFILE CHECKSUM: d5fb0415b7b630a7a1f1ea050b6559b9f56dbd43
 
 COCOAPODS: 1.16.2

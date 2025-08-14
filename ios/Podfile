@@ -2,6 +2,8 @@ require_relative '../node_modules/react-native/scripts/react_native_pods'
 require_relative '../node_modules/@react-native-community/cli-platform-ios/native_modules'
 
 platform :ios, '16.0' # Adjust minimum iOS version if needed
+use_frameworks! :linkage => :static
+
 
 target 'groccer' do
   config = use_native_modules!
@@ -10,11 +12,12 @@ target 'groccer' do
     :path => '../node_modules/react-native',
     :hermes_enabled => false # Set to true if using Hermes
   )
+  fabric_enabled = false
 
   # Firebase pods
   pod 'Firebase/Auth', '~> 11.15.0'
   # Add other Firebase pods if needed (e.g., pod 'Firebase/Analytics')
-  use_frameworks! :linkage => :static
+ 
   $RNFirebaseAsStaticFramework = true
 end
 
