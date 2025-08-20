@@ -11,7 +11,11 @@ const Custombutton = ({text, onpress, color, textclr, loading, loader}) => {
       onPress={onpress}
       disabled={loading}
       style={[styles.buttoncontainer, {backgroundColor: color}]}>
-     { loading === true ? loader :  <Text style={[styles.buttontext, {color: textclr}]}>{text}</Text>}
+      {loading === true ? (
+        loader
+      ) : (
+        <Text style={[styles.buttontext, {color: textclr}]}>{text}</Text>
+      )}
     </TouchableOpacity>
   );
 };
@@ -31,5 +35,4 @@ const styles = StyleSheet.create({
     fontSize: hp('2.2%'),
     fontFamily: 'GilroySemiBold',
   },
-
 });

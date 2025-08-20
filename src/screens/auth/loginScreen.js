@@ -1,4 +1,12 @@
-import {StyleSheet, Text, TextInput, View} from 'react-native';
+import {
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+  RefreshControl,
+  Keyboard,
+  Alert,
+} from 'react-native';
 import React, {useRef, useState} from 'react';
 import {
   widthPercentageToDP as wp,
@@ -9,9 +17,15 @@ import {useNavigation} from '@react-navigation/native';
 import appColors from '../../components/appColors';
 import BackButtonComponent from '../../components/backButtonComponent';
 import CarrotIcon from '../../assets/svg/icons/carrot.svg';
+import Custombutton from '../../components/customButton';
+import {LoginUser} from '../../config/Functions';
+import {ActivityIndicator} from 'react-native';
 
 const LoginScreen = () => {
   const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [loading, setLoading] = useState(false);
+
   const navigation = useNavigation();
   return (
     <View style={styles.main}>
@@ -31,6 +45,51 @@ const LoginScreen = () => {
             onChangeText={value => setEmail(value)}
           />
         </View>
+        <Text style={styles.inputtitle}>Password</Text>
+        <View style={[styles.inputContainer]}>
+          <TextInput
+            style={styles.inputStyle}
+            placeholder={'Enter Your Password'}
+            placeholderTextColor={appColors.txtgreydark}
+            value={password}
+            secureTextEntry={true}
+            onChangeText={value => setPassword(value)}
+          />
+        </View>
+      </View>
+      <View style={styles.middlecon}>
+        <Text style={styles.middletext}>Forgot Password?</Text>
+      </View>
+      <View style={{alignItems: 'center', marginTop: hp('4%')}}>
+        <Custombutton
+          text={'Log In'}
+          color={appColors.maincolor}
+          textclr={appColors.txtwhite}
+          loader={
+            <ActivityIndicator size={'large'} color={appColors.txtwhite} />
+          }
+          loading={loading}
+          onpress={() => {
+            setLoading(true);
+            if (email.length == 0 || password.length == 0) {
+              setLoading(false);
+              Alert.alert('Error', 'Fields Cannot Be Empty');
+            } else {
+              Keyboard.dismiss();
+              LoginUser(email, password, loading).then(res => {
+                setLoading(false);
+              });
+            }
+          }}
+        />
+      </View>
+      <View style={{alignItems: 'center', marginTop: hp('1.5%')}}>
+        <Text style={styles.middletext}>
+          Don’t have an account?{' '}
+          <Text style={[styles.middlecon, {color: appColors.maincolor}]}>
+            Singup
+          </Text>
+        </Text>
       </View>
     </View>
   );
@@ -69,16 +128,24 @@ const styles = StyleSheet.create({
     fontFamily: 'GilroySemiBold',
   },
   inputStyle: {
-    inputStyle: {
-      color: appColors.txtblack,
-      alignItems: 'flex-start',
-      alignSelf: 'flex-start',
-      textAlignVertical: 'bottom',
-      fontFamily: 'GilroyMedium',
-      fontSize: hp('1.8%'),
-      width: wp('90%'),
-      borderBottomWidth: 0.4,
-      borderBottomColor: appColors.greylight,
-    },
+    color: appColors.txtblack,
+    alignItems: 'flex-start',
+    alignSelf: 'flex-start',
+    textAlignVertical: 'bottom',
+    fontFamily: 'GilroyMedium',
+    fontSize: hp('1.8%'),
+    width: wp('90%'),
+    borderBottomWidth: 0.4,
+    borderBottomColor: appColors.greylight,
+  },
+  middlecon: {
+    alignSelf: 'flex-end',
+  },
+  middletext: {
+    color: appColors.txtblack,
+    fontSize: hp('1.5%'),
+    fontFamily: 'GilroyMedium',
+    marginTop: hp('1%'),
+    marginRight: wp('2%'),
   },
 });
