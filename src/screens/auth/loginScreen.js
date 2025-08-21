@@ -3,9 +3,9 @@ import {
   Text,
   TextInput,
   View,
-  RefreshControl,
   Keyboard,
   Alert,
+  SafeAreaView,
 } from 'react-native';
 import React, {useRef, useState} from 'react';
 import {
@@ -29,68 +29,72 @@ const LoginScreen = () => {
   const navigation = useNavigation();
   return (
     <View style={styles.main}>
-      <View style={styles.imgcon}>
-        <CarrotIcon />
-      </View>
-      <View style={styles.body}>
-        <Text style={styles.titletxt}>Loging</Text>
-        <Text style={styles.subtitletext}>Enter your emails and password</Text>
-        <Text style={styles.inputtitle}>Email</Text>
-        <View style={[styles.inputContainer]}>
-          <TextInput
-            style={styles.inputStyle}
-            placeholder={'Enter Your Email'}
-            placeholderTextColor={appColors.txtgreydark}
-            value={email}
-            onChangeText={value => setEmail(value)}
-          />
+      <SafeAreaView>
+        <View style={styles.imgcon}>
+          <CarrotIcon />
         </View>
-        <Text style={styles.inputtitle}>Password</Text>
-        <View style={[styles.inputContainer]}>
-          <TextInput
-            style={styles.inputStyle}
-            placeholder={'Enter Your Password'}
-            placeholderTextColor={appColors.txtgreydark}
-            value={password}
-            secureTextEntry={true}
-            onChangeText={value => setPassword(value)}
-          />
-        </View>
-      </View>
-      <View style={styles.middlecon}>
-        <Text style={styles.middletext}>Forgot Password?</Text>
-      </View>
-      <View style={{alignItems: 'center', marginTop: hp('4%')}}>
-        <Custombutton
-          text={'Log In'}
-          color={appColors.maincolor}
-          textclr={appColors.txtwhite}
-          loader={
-            <ActivityIndicator size={'large'} color={appColors.txtwhite} />
-          }
-          loading={loading}
-          onpress={() => {
-            setLoading(true);
-            if (email.length == 0 || password.length == 0) {
-              setLoading(false);
-              Alert.alert('Error', 'Fields Cannot Be Empty');
-            } else {
-              Keyboard.dismiss();
-              LoginUser(email, password, loading).then(res => {
-                setLoading(false);
-              });
-            }
-          }}
-        />
-      </View>
-      <View style={{alignItems: 'center', marginTop: hp('1.5%')}}>
-        <Text style={styles.middletext}>
-          Don’t have an account?{' '}
-          <Text style={[styles.middlecon, {color: appColors.maincolor}]}>
-            Singup
+        <View style={styles.body}>
+          <Text style={styles.titletxt}>Loging</Text>
+          <Text style={styles.subtitletext}>
+            Enter your emails and password
           </Text>
-        </Text>
-      </View>
+          <Text style={styles.inputtitle}>Email</Text>
+          <View style={[styles.inputContainer]}>
+            <TextInput
+              style={styles.inputStyle}
+              placeholder={'Enter Your Email'}
+              placeholderTextColor={appColors.txtgreydark}
+              value={email}
+              onChangeText={value => setEmail(value)}
+            />
+          </View>
+          <Text style={styles.inputtitle}>Password</Text>
+          <View style={[styles.inputContainer]}>
+            <TextInput
+              style={styles.inputStyle}
+              placeholder={'Enter Your Password'}
+              placeholderTextColor={appColors.txtgreydark}
+              value={password}
+              secureTextEntry={true}
+              onChangeText={value => setPassword(value)}
+            />
+          </View>
+        </View>
+        <View style={styles.middlecon}>
+          <Text style={styles.middletext}>Forgot Password?</Text>
+        </View>
+        <View style={{alignItems: 'center', marginTop: hp('4%')}}>
+          <Custombutton
+            text={'Log In'}
+            color={appColors.maincolor}
+            textclr={appColors.txtwhite}
+            loader={
+              <ActivityIndicator size={'large'} color={appColors.txtwhite} />
+            }
+            loading={loading}
+            onpress={() => {
+              setLoading(true);
+              if (email.length == 0 || password.length == 0) {
+                setLoading(false);
+                Alert.alert('Error', 'Fields Cannot Be Empty');
+              } else {
+                Keyboard.dismiss();
+                LoginUser(email, password, loading).then(res => {
+                  setLoading(false);
+                });
+              }
+            }}
+          />
+        </View>
+        <View style={{alignItems: 'center', marginTop: hp('1.5%')}}>
+          <Text style={styles.middletext}>
+            Don’t have an account?{' '}
+            <Text style={[styles.middlecon, {color: appColors.maincolor}]}>
+              Singup
+            </Text>
+          </Text>
+        </View>
+      </SafeAreaView>
     </View>
   );
 };
